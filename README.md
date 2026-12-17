@@ -1,17 +1,23 @@
 # @webship.co/workspace-ai-commands
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-ai-commands) · [GitHub](https://github.com/webship/workspace-ai-commands) · [Issues](https://github.com/webship/workspace-ai-commands/issues) · [Releases](https://github.com/webship/workspace-ai-commands/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/ai-commands) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 The **AI Commands** workspace of the [Webship Workspace](https://github.com/webship/workspace) dashboard:
 the `ai-commands/` folder (type `ai-items`), its settings file (`core/config/workspace.ai-commands.settings.yml`),
 its commands and its docs, as a plugin.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-ai-commands
+bash core/scripts/plugins.sh --require @webship.co/workspace-ai-commands
 bash core/scripts/plugins.sh --activate ai-commands     # puts `ai-commands` on the workspaces list of settings.yml
 bash core/scripts/plugins.sh --install ai-commands      # the folder, its settings file (once), its commands, its docs (once)
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require ai-commands --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The settings file and the docs are placed once and never overwritten: they hold what you put there.
 `--deactivate` takes the workspace off the list; the folder and its content stay.
